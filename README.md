@@ -44,3 +44,14 @@ No database, XML file, API key or backend is required for this demo. Assumptions
 - Waterfowl cycle, feed, labour and breeder assumptions: the supplied `Kazakh-Hungarian Waterfowl Project v4.xlsx`, especially `Investor View` and `Cohort Assumptions`.
 - Waterfowl mortality: midpoint planning assumptions from the supplied large-farm mortality guidance. Losses are converted to phase-specific weekly survival rates, not spread as one flat percentage.
 - The goose meat/fattening mortality target is an explicit extrapolation from roasting-goose guidance because the supplied table does not give a separate long-cycle meat-goose benchmark.
+
+## 2026 Hungarian demo cost basis
+
+- Compound feed: HUF 138.21–146.56/kg by phase, based on AKI PÁIR October 2026 broiler-feed sales prices.
+- Gavage maize: HUF 82.25/kg, based on the AKI PÁIR 2026 week-47 domestic feed-maize producer price. This is a raw-maize proxy, not a disclosed integrator contract price.
+- Labour: HUF 3,700/hour total employer planning cost, derived from 2026 agricultural earnings and rounded for demo use.
+- Water and sewer: HUF 1,212.44/m³ net reference (HUF 258.44 water + HUF 954 sewer). Farms using a private well or without sewer discharge require a different tariff.
+- Electricity: HUF 85/kWh planning reference, derived from the Eurostat 2026-H1 Hungarian non-household average and rounded to HUF.
+- Heat: HUF 35/kWh and bedding: HUF 70/kg are explicit editable demo assumptions because large-farm contract prices are not public.
+
+Feed and drinking water scale with biological consumption. Labour includes a fixed weekly supervision floor and a 0.88 scale exponent; electricity uses 0.85 and heat 0.82 to represent building-level fixed loads and economies of scale. These are transparent modelling assumptions, not claimed MasterFood or KEL-FÉDER cost data.
