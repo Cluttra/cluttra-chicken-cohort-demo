@@ -55,3 +55,9 @@ No database, XML file, API key or backend is required for this demo. Assumptions
 - Heat: HUF 35/kWh and bedding: HUF 70/kg are explicit editable demo assumptions because large-farm contract prices are not public.
 
 Feed and drinking water scale with biological consumption. Labour includes a fixed weekly supervision floor and a 0.88 scale exponent; electricity uses 0.85 and heat 0.82 to represent building-level fixed loads and economies of scale. These are transparent modelling assumptions, not claimed MasterFood or KEL-FÉDER cost data.
+
+## Cost chart and currency
+
+The weekly chart has a multi-select cost filter for feed, water, veterinary and labour cost. Selected cost components are shown as one stacked bar, while live stock remains a separate bar on the right-hand scale.
+
+Hungarian mode displays HUF. English mode converts every displayed and exported cost to EUR using the latest ECB daily HUF/EUR reference rate from `EXR.D.HUF.EUR.SP00.A`. The Worker-side `/api/ecb-rate` endpoint caches the latest observation; if the ECB cannot be reached, the app uses the dated fallback of 369.65 HUF/EUR from 4 December 2026 and labels it as a fallback.
