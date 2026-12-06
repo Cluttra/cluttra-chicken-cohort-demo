@@ -4,8 +4,8 @@ import "./chart.css";
 import "./logo.css";
 
 export const metadata: Metadata = {
-  title: "Cluttra Demo – Chicken Cohort Simulator",
-  description: "Bilingual interactive weekly planning model for broiler, layer and breeder chicken cohorts.",
+  title: "Cluttra LLC Demo – Csirke kohorszszimulátor",
+  description: "Interaktív heti tervezési modell brojler-, tojó- és tenyészcsirke-kohorszokhoz.",
   other: {
     "codex-preview": "development",
   },
@@ -21,7 +21,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="hu" suppressHydrationWarning>
+    <html lang="hu">
       <body className="antialiased">{children}</body>
     </html>
   );

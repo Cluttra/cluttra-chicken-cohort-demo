@@ -1,6 +1,8 @@
-# Chicken Cohort Simulator
+# Poultry Cohort Operations Simulator
 
-Interactive executive demo for weekly broiler, commercial-layer and broiler-breeder cohort planning. The model recalculates flock survival, feed demand, labour, health events, egg output and direct OPEX in the browser. CSV export is included.
+Interactive bilingual demo for weekly chicken, goose and duck cohort planning. It supports a percentage utilisation mix (roasting, meat/fattening, liver/force-fed and breeder where applicable), then aggregates flock survival, feed demand, labour, health events and direct OPEX. CSV export is included.
+
+The scope is deliberately operational: no animal-sale revenue, processing revenue, whole-project profitability, IRR or investor-return calculation is included.
 
 ## Important model boundary
 
@@ -35,7 +37,10 @@ This repository builds to a Cloudflare-compatible ESM Worker via Vinext.
 
 No database, XML file, API key or backend is required for this demo. Assumptions currently live in `app/page.tsx`; an ERP implementation should move them into governed master-data tables and versioned veterinary/feed programmes.
 
-## Reference basis
+## Model basis
 
 - Aviagen Ross 308 technical portal: https://ross-intl.aviagen.com/eu/brands/ross/products/ross-308
 - Hy-Line management guide: https://www.hyline.com/varieties/guide
+- Waterfowl cycle, feed, labour and breeder assumptions: the supplied `Kazakh-Hungarian Waterfowl Project v4.xlsx`, especially `Investor View` and `Cohort Assumptions`.
+- Waterfowl mortality: midpoint planning assumptions from the supplied large-farm mortality guidance. Losses are converted to phase-specific weekly survival rates, not spread as one flat percentage.
+- The goose meat/fattening mortality target is an explicit extrapolation from roasting-goose guidance because the supplied table does not give a separate long-cycle meat-goose benchmark.
